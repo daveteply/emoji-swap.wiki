@@ -55,7 +55,8 @@ If the candidate list happens to be 1 less then the threshold...
   1. from the previous tile, in the same direction
        1. skip next tile
        2. check next tile
-       <img src="images/potential-extended.png" alt="find extended potential matches diagram" width="150px" />
+
+<img width="345" height="361" alt="potential-extended" src="https://github.com/user-attachments/assets/81f79356-16f7-4918-8827-eaa5ac053dc8" />
 
 There is another category of potential matches - staggered matches. These are searched during the initial find algorithm as it must be acted upon each tile.
 For each tile...
@@ -65,7 +66,8 @@ For each tile...
    1. start with the first tile in list
    2. filter remaining tiles that match list
    3. if length of filtered list meets the threshold, potential match found!
-   <img src="images/potential-staggered.png" alt="find staggered potential matches diagram" width="150px" />
+
+<img width="342" height="362" alt="potential-staggered" src="https://github.com/user-attachments/assets/11b78ea9-f9c1-4016-9512-122290a2369d" />
 
 <!-- You can use the [editor on GitHub](https://github.com/daveteply/emoji-swap/edit/gh-pages/index.md) to maintain and preview the content for your website in Markdown files.
 
