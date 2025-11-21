@@ -48,7 +48,8 @@ For each tile...
 If the candidate list happens to be 1 less then the threshold...
 1. perform potential match
   1. from the previous tile, look in diagonal directions for potential match
-  <img src="images/potential.png" alt="find potential matches diagram" width="150px" />
+
+<img width="339" height="368" alt="potential" src="https://github.com/user-attachments/assets/16a44d02-56ff-4bc1-8b88-88ecbbed5584" />
   
 2. extended potential match
   1. from the previous tile, in the same direction
