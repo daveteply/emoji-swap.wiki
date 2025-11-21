@@ -1,9 +1,5 @@
 ## Welcome to 😺 Emoji Swap!
 
-**[Demo](demo-1.1.1/)** Play the game!
-
-**[GitHub](https://github.com/daveteply/emoji-swap)** A link to the project source
-
 ### Discussion and Algorithm
 
 #### Emoji Rendering
