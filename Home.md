@@ -43,7 +43,7 @@ For each tile...
      1. add tile to candidate list
      1. recurse until the next tile doesn't match
   3. is candidate list length within threshold? (note: this allows for any length match!)
-  <img src="images/find-matches.png" alt="find matches diagram" width="150px" />
+<img width="351" height="366" alt="find-matches" src="https://github.com/user-attachments/assets/99a8b8d1-21c2-4d73-bb5b-d57d79e8909b" />
   
 If the candidate list happens to be 1 less then the threshold...
 1. perform potential match
